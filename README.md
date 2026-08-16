@@ -52,7 +52,7 @@ Neste GitHub, compartilho meus projetos, estudos e experiências, registrando mi
 ### 💻 Linguagens & Technologias
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,html,css,js,php,nodejs,mysql,arduino,git,github,vscode,figma" height="36" />
+  <img src="https://skillicons.dev/icons?i=java,c,cpp,python,html,css,js,php,nodejs,mysql,arduino,git,github,vscode,figma" height="36" />
 </p>
 
 
