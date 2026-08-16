@@ -19,7 +19,7 @@
 
 Me chamo Davi Henrique P. Rocha, tenho 19 anos e sou de Minas Gerais, Brasil. Sou técnico em Desenvolvimento de Sistemas e atualmente curso Ciência da Computação na [Universidade Católica do Leste de Minas Gerais - UNILESTE](https://www.unileste.catolica.edu.br/portal/). 
 
-Sou apaixonado por tecnologia e estou constantemente buscando aprender, desenvolver projetos e transformar ideias em soluções. Tenho interesse especialmente por desenvolvimento de software, programação e novas tecnologias.
+Sou um grande fã da tecnologia e estou constantemente buscando aprender, desenvolver projetos e transformar ideias em soluções. Tenho interesse especialmente por desenvolvimento de software, programação e novas tecnologias.
 
 Neste GitHub, compartilho meus projetos, estudos e experiências, registrando minha evolução como desenvolvedor.
 
